@@ -1,0 +1,352 @@
+EXPLICATION COMPLÈTE DU PROJET
+Modélisation d’un agent de Reinforcement Learning pour MountainCar
+Méthode principale : Q-Learning
+
+Ce fichier explique, dans l’ordre, ce que nous avons fait dans le projet et pourquoi.
+
+
+1. OBJECTIF GÉNÉRAL
+-------------------
+
+Le but est d’entraîner un agent intelligent à résoudre l’environnement MountainCar.
+La voiture se trouve dans une vallée. Son moteur n’est pas assez puissant pour
+monter directement la pente. Elle doit donc apprendre à prendre de l’élan :
+
+    1. accélérer vers la gauche ;
+    2. utiliser le mouvement obtenu ;
+    3. accélérer vers la droite ;
+    4. atteindre la position objectif située à droite.
+
+L’agent ne reçoit pas la solution. Il l’apprend en essayant des actions et en
+observant les récompenses obtenues.
+
+
+2. PRÉPARATION DE L’ENVIRONNEMENT
+---------------------------------
+
+L’environnement utilisé est « MountainCar-v0 » de Gymnasium.
+
+Il contient :
+
+    - une observation à deux valeurs : position et vitesse ;
+    - trois actions : gauche, aucune accélération, droite ;
+    - une récompense de -1 à chaque étape ;
+    - une limite de 200 étapes par épisode ;
+    - une réussite lorsque la voiture atteint l’objectif.
+
+La récompense négative encourage l’agent à réussir en utilisant le moins
+d’étapes possible.
+
+Le fichier src/environment.py crée l’environnement, décrit ses paramètres,
+exécute une politique aléatoire et peut capturer une image de l’environnement.
+
+
+3. EXPLORATION AVEC UNE POLITIQUE ALÉATOIRE
+-------------------------------------------
+
+Avant d’entraîner l’agent, nous avons observé le comportement d’une politique
+aléatoire.
+
+À chaque étape, cette politique choisit une action au hasard. Elle sert de
+référence (baseline) : elle montre ce qui se passe sans apprentissage.
+
+Pour chaque épisode, nous enregistrons :
+
+    - la récompense totale ;
+    - le nombre d’étapes ;
+    - la position finale ;
+    - la position maximale atteinte ;
+    - la réussite ou l’échec.
+
+Cette étape permet de comparer ensuite l’agent Q-Learning à une stratégie qui
+ne possède aucune connaissance.
+
+
+4. DISCRÉTISATION DE L’ÉTAT
+---------------------------
+
+Les valeurs de position et de vitesse sont continues. Une table Q ne peut pas
+stocker une ligne pour une infinité de valeurs. Nous divisons donc chaque
+dimension en intervalles.
+
+Avec une discrétisation 20 x 20 :
+
+    - la position est divisée en 20 cases ;
+    - la vitesse est divisée en 20 cases ;
+    - l’état devient une paire d’indices, par exemple (7, 12).
+
+Le fichier src/discretization.py transforme l’observation réelle en indices de
+cases et évite les indices hors limites.
+
+La table Q possède alors la forme :
+
+    (nombre de cases de position, nombre de cases de vitesse, nombre d’actions)
+
+Pour 20 x 20 et 3 actions, elle contient 20 x 20 x 3 valeurs.
+
+
+5. CRÉATION DE L’AGENT Q-LEARNING
+---------------------------------
+
+Le fichier src/q_learning.py définit la classe QLearningAgent.
+
+Au départ, toutes les valeurs Q sont initialisées à zéro. Une valeur Q estime
+la qualité d’une action dans un état donné :
+
+    Q(état, action) = qualité estimée de cette action dans cet état.
+
+Les paramètres principaux sont :
+
+    - alpha = 0.1 : vitesse d’apprentissage ;
+    - gamma = 0.99 : importance des récompenses futures ;
+    - epsilon = 1.0 : niveau initial d’exploration ;
+    - epsilon_decay = 0.995 : diminution de l’exploration ;
+    - min_epsilon = 0.01 : exploration minimale ;
+    - state_bins = (20, 20) : discrétisation de l’état.
+
+
+6. CHOIX DES ACTIONS : EXPLORATION ET EXPLOITATION
+--------------------------------------------------
+
+L’agent utilise la stratégie epsilon-greedy :
+
+    - avec une probabilité epsilon, il choisit une action aléatoire
+      (exploration) ;
+    - sinon, il choisit l’action qui possède la meilleure valeur Q connue
+      (exploitation).
+
+Au début, l’agent explore beaucoup. Après chaque épisode, epsilon est diminué
+avec la formule :
+
+    epsilon = max(epsilon_min, epsilon x epsilon_decay)
+
+Ainsi, l’agent découvre d’abord différentes stratégies, puis utilise davantage
+la stratégie qu’il a apprise.
+
+
+7. MISE À JOUR DE LA TABLE Q
+----------------------------
+
+Après avoir choisi une action, l’agent reçoit une récompense et observe le nouvel
+état. Il met à jour la valeur Q avec la formule de Q-Learning :
+
+    cible = récompense + gamma x max(Q(nouvel état, actions suivantes))
+    erreur TD = cible - Q(état, action)
+    Q(état, action) = Q(état, action) + alpha x erreur TD
+
+Si l’épisode est terminé, la cible est simplement la récompense immédiate.
+
+Cette mise à jour transfère progressivement les informations vers les actions
+qui permettent d’obtenir de meilleures récompenses futures.
+
+
+8. ENTRAÎNEMENT DE L’AGENT
+--------------------------
+
+Le fichier src/training.py contient train_agent(). Pour chaque épisode :
+
+    1. réinitialiser MountainCar avec une graine déterministe ;
+    2. convertir l’observation initiale en état discret ;
+    3. choisir une action avec epsilon-greedy ;
+    4. exécuter l’action dans l’environnement ;
+    5. recevoir la récompense et le nouvel état ;
+    6. mettre à jour la table Q ;
+    7. continuer jusqu’à la réussite ou la limite de 200 étapes ;
+    8. diminuer epsilon ;
+    9. enregistrer les métriques de l’épisode.
+
+L’entraînement de référence utilise généralement 10 000 épisodes. Chaque épisode
+est indépendant, mais la table Q est conservée et améliorée au fil du temps.
+
+
+9. ÉVALUATION APRÈS L’ENTRAÎNEMENT
+----------------------------------
+
+Après l’entraînement, l’agent est évalué séparément. Pendant l’évaluation,
+explore=False : l’agent choisit uniquement les meilleures actions de sa table Q.
+
+Nous calculons sur 50 épisodes :
+
+    - la récompense moyenne ;
+    - l’écart-type de la récompense ;
+    - le nombre moyen d’étapes ;
+    - le taux de réussite ;
+    - la position maximale moyenne.
+
+Cette séparation est importante : les résultats d’évaluation mesurent la
+politique apprise, sans ajouter de décisions aléatoires.
+
+
+10. EXPÉRIENCES SUR LES HYPERPARAMÈTRES
+---------------------------------------
+
+Le fichier src/experiments.py organise les expériences et sauvegarde les
+résultats dans results/.
+
+Nous comparons :
+
+    - discrétisation : 10x10, 20x20, 30x30, 40x40 ;
+    - taux d’apprentissage alpha : 0.1 et 0.2 ;
+    - facteur d’actualisation gamma : 0.90, 0.95, 0.99, 0.995 ;
+    - décroissance epsilon : 0.990, 0.995, 0.999.
+
+Pour rendre la comparaison plus fiable, chaque configuration est exécutée avec
+les graines 42, 101, 202, 303 et 404. Les résultats sont ensuite regroupés et
+comparés avec les mêmes métriques d’évaluation.
+
+
+11. COMPARAISON CONTRÔLÉE DE ALPHA
+----------------------------------
+
+Une expérience supplémentaire compare alpha=0.1 et alpha=0.2 avec les mêmes
+autres paramètres, le même nombre d’épisodes et plusieurs graines.
+
+Cette comparaison contrôle les autres variables. On peut donc discuter plus
+proprement de l’influence du taux d’apprentissage.
+
+
+12. FICHIERS PRODUITS
+---------------------
+
+Les fichiers CSV contiennent les mesures numériques :
+
+    - results/csv/03_baseline_training.csv ;
+    - results/csv/03_baseline_evaluation.csv ;
+    - results/csv/03_hyperparameter_evaluation_summary.csv ;
+    - results/csv/03_sweep_all_runs_eval.csv ;
+    - results/csv/04_fair_comparison_runs.csv ;
+    - results/csv/04_fair_comparison_summary.csv ;
+    - results/csv/sweep/*.csv.
+
+Le fichier JSON results/experiment_logs/03_baseline_log.json conserve un résumé
+de l’entraînement : durée, réussite globale, récompense des 100 derniers
+épisodes, nombre moyen d’étapes et epsilon final.
+
+Les figures sauvegardées dans results/figures/ comprennent notamment :
+
+    - l’environnement MountainCar ;
+    - la baseline aléatoire ;
+    - la récompense cumulée ;
+    - la moyenne glissante des récompenses ;
+    - les étapes par épisode ;
+    - la position maximale ;
+    - la décroissance d’epsilon ;
+    - la comparaison des hyperparamètres ;
+    - la comparaison politique aléatoire / Q-Learning ;
+    - la heatmap de la politique Q.
+
+
+13. ORDRE D’EXÉCUTION DES NOTEBOOKS
+-----------------------------------
+
+Les notebooks doivent être exécutés dans cet ordre :
+
+    1. 01_Environment_Exploration.ipynb
+       Découverte de MountainCar et baseline aléatoire.
+
+    2. 02_Q_Learning_Implementation.ipynb
+       Discrétisation, agent Q-Learning et premier entraînement.
+
+    3. 03_Experiments_and_Tuning.ipynb
+       Entraînement de référence et recherche des hyperparamètres.
+
+    4. 04_Results_and_Analysis.ipynb
+       Lecture des CSV, création des figures et analyse finale.
+
+Il faut ouvrir Jupyter depuis le dossier du projet afin que les chemins relatifs
+vers src/ et results/ soient correctement trouvés.
+
+
+14. INSTALLATION ET LANCEMENT
+-----------------------------
+
+Dans le Terminal, se placer dans le projet :
+
+    cd "/Users/macbookair/Documents/Rl Ml"
+
+Puis lancer Jupyter avec le même Python que celui utilisé par Anaconda :
+
+    /opt/anaconda3/bin/python -m jupyter notebook
+
+Ouvrir ensuite les quatre notebooks dans l’ordre indiqué ci-dessus.
+
+Le projet contient déjà Gymnasium, comme le confirme le test :
+
+    /opt/anaconda3/bin/python -c "import gymnasium; print('Gymnasium OK')"
+
+Si pip affiche « PermissionError: Operation not permitted », ce n’est pas une
+erreur de Q-Learning : macOS bloque l’exécution ou l’accès à un chemin. Il faut
+alors utiliser le Terminal avec le bon dossier courant et le même interpréteur
+que Jupyter, ou utiliser l’environnement Anaconda correspondant. Ne pas
+installer une deuxième version de Python au hasard.
+
+
+15. ERREUR RENCONTRÉE AVEC LA FIGURE MANQUANTE
+----------------------------------------------
+
+L’erreur FileNotFoundError signalait que le notebook cherchait :
+
+    results/figures/03_compare_discretization.png
+
+Cette image est créée par la fonction generate_comparison_figures(), elle-même
+appelée après la génération du résumé des hyperparamètres. Si elle n’existe pas,
+il faut exécuter entièrement l’étape d’expériences et de tuning du notebook 03
+avant d’exécuter la cellule 7 du notebook 04.
+
+Il faut aussi vérifier que le notebook est lancé depuis le bon projet et que le
+chemin utilisé est exactement :
+
+    /Users/macbookair/Documents/Rl Ml/results/figures/
+
+La cellule 7 ne doit pas être exécutée avant la création des figures. Le problème
+était donc un fichier de résultat absent, et non un problème de matplotlib.
+
+
+16. INTERPRÉTATION DES RÉSULTATS
+--------------------------------
+
+Les courbes d’entraînement servent à voir si l’agent progresse. Une amélioration
+de la récompense moyenne, une augmentation de la position maximale et une
+diminution du nombre d’étapes indiquent généralement un apprentissage.
+
+Le taux de réussite est la métrique la plus directe : il mesure la proportion
+d’épisodes dans lesquels la voiture atteint l’objectif.
+
+La heatmap de la table Q montre l’action préférée dans les différentes zones de
+l’espace position-vitesse. Elle aide à expliquer la politique apprise, mais elle
+ne remplace pas l’évaluation numérique.
+
+La comparaison avec la politique aléatoire montre si Q-Learning apporte une
+amélioration réelle par rapport à l’absence d’apprentissage.
+
+
+17. LIMITES DU PROJET
+---------------------
+
+    - La discrétisation perd de l’information sur l’état continu.
+    - Une table Q devient moins pratique lorsque l’espace d’état augmente.
+    - Les résultats peuvent varier selon la graine aléatoire.
+    - Le nombre d’épisodes et les hyperparamètres influencent fortement le score.
+    - Q-Learning tabulaire est adapté à ce petit environnement, mais pas toujours
+      à des problèmes beaucoup plus complexes.
+
+
+18. AMÉLIORATIONS POSSIBLES
+---------------------------
+
+    - comparer avec SARSA ou un réseau de neurones DQN ;
+    - utiliser une représentation continue de l’état ;
+    - augmenter le nombre de graines et fournir des intervalles de confiance ;
+    - tester une discrétisation adaptative ;
+    - ajouter une vidéo ou une capture de l’agent entraîné ;
+    - analyser plus précisément la stabilité et le temps d’entraînement.
+
+
+19. RÉSUMÉ EN UNE PHRASE
+------------------------
+
+Nous avons transformé MountainCar en états discrets, entraîné un agent avec
+Q-Learning et epsilon-greedy, évalué sa politique sans exploration, testé ses
+hyperparamètres avec plusieurs graines, puis enregistré des tableaux CSV,
+des graphiques et une heatmap pour interpréter les résultats.
+

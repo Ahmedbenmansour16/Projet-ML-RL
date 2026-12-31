@@ -1,0 +1,642 @@
+{"kind":"deck","id":"pr/934uio","name":"Deck"}
+{"kind":"layout","id":"ly/2t4fitwr","editable":false,"name":"Master","type":"master"}
+{"kind":"layout","id":"ly/65cfexsv","editable":false,"name":"Title Slide","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"}]}
+{"kind":"layout","id":"ly/fmhw7q1w","editable":false,"name":"Section Header","type":"sectionHeader","placeholders":[{"name":"title","type":"title"}]}
+{"kind":"layout","id":"ly/ahoz6p4j","editable":false,"name":"Title and Body","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/72tcf6po","editable":false,"name":"Title and Two Column","type":"twoColTx","placeholders":[{"name":"title","type":"title"},{"name":"Left column","type":"body"},{"name":"Right column","type":"body"}]}
+{"kind":"layout","id":"ly/g7qtgb25","editable":false,"name":"Title and One Column","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/qpk3idc7","editable":false,"name":"Blank","type":"blank"}
+{"kind":"slide","id":"sl/govy40","slideIndex":0,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"SOUTENANCE ORALE · APPRENTISSAGE PAR RENFORCEMENT","textShapes":5,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/fe14z6ds","slideIndex":0,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/gfa5sbux","slideIndex":0,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/hgjm1gvi","slideIndex":0,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/2hsnulc3","slideIndex":0,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/32143qdo","slideIndex":0,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/43a5wvu9","slideIndex":0,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/p43650vu","slideIndex":0,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/q5cny5cf","slideIndex":0,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/r6lo7qdk","slideIndex":0,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/7qtkraps","slideIndex":0,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/6pk3y5o7","slideIndex":0,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/tcv2tk7y","slideIndex":0,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/sbml0f6d","slideIndex":0,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/jmtknqpg","slideIndex":0,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ylk3ul8b","slideIndex":0,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/5ob2p07m","slideIndex":0,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/kn2lwvq1","slideIndex":0,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/3id4zup0","slideIndex":0,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/2h436pof","slideIndex":0,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ed8nyt8n","slideIndex":0,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/zeho7y98","slideIndex":0,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/0fq503qt","slideIndex":0,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/1gz69ory","slideIndex":0,"position":{"left":74,"top":54,"width":1000,"height":25},"name":"text","text":"SOUTENANCE ORALE · APPRENTISSAGE PAR RENFORCEMENT","geometry":"rect","lineWidth":0,"style":{"fontSize":16,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/m18n2t8j","slideIndex":0,"position":{"left":74,"top":116,"width":820,"height":150},"name":"text","text":"Modélisation d’un agent\npour MountainCar","geometry":"rect","lineWidth":0,"style":{"fontSize":50.67,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/n21oby94","slideIndex":0,"position":{"left":76,"top":300,"width":820,"height":35},"name":"text","text":"Q-Learning tabulaire et discrétisation de l’espace d’états","geometry":"rect","lineWidth":0,"style":{"fontSize":24,"typeface":"Arial","color":"#20D4EF","alignment":"left"}}
+{"kind":"shape","id":"sh/o3ap43qp","slideIndex":0,"position":{"left":74,"top":548,"width":1130,"height":82},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/94j6d8ra","slideIndex":0,"position":{"left":98,"top":563,"width":180,"height":20},"name":"text","text":"Projet de groupe","geometry":"rect","lineWidth":0,"style":{"fontSize":13.33,"typeface":"Arial","color":"#AAB8CD","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/25onq9sf","slideIndex":0,"position":{"left":98,"top":589,"width":850,"height":22},"name":"text","text":"Mouhamed Dhia Mouha  ·  Ahmed Benmansour  ·  Khaled Mouhamed","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"image","id":"im/07y1g36h","slideIndex":0,"position":{"left":885,"top":115,"width":300,"height":220},"fit":"contain","name":"","alt":"MountainCar environment"}
+{"kind":"notes","id":"nt/govy40","slideIndex":0,"text":""}
+{"kind":"slide","id":"sl/xcmbpn","slideIndex":1,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"01 · PLAN","textShapes":18,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/21orqtgb","slideIndex":1,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/p4fal8fm","slideIndex":1,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/o369s3y1","slideIndex":1,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/bqxsnyxs","slideIndex":1,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/qporudg7","slideIndex":1,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/dsfap8fy","slideIndex":1,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/cr69w3yd","slideIndex":1,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/zuhsrixo","slideIndex":1,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/yt8rydg3","slideIndex":1,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/076t432p","slideIndex":1,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/l8fux8ja","slideIndex":1,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ylob2dkj","slideIndex":1,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/z6xcvy14","slideIndex":1,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/8bqt8n21","slideIndex":1,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/9czu1sj6","slideIndex":1,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/m98b6dkv","slideIndex":1,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/7ahczi1g","slideIndex":1,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/wfqtcn2x","slideIndex":1,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/hgju5sji","slideIndex":1,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/5wfupsbm","slideIndex":1,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/4v6twna1","slideIndex":1,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/3udcnitg","slideIndex":1,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/it4budcv","slideIndex":1,"position":{"left":74,"top":36,"width":440,"height":22},"name":"text","text":"01 · PLAN","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/d0futcbi","slideIndex":1,"position":{"left":74,"top":70,"width":1130,"height":58},"name":"text","text":"Une progression du problème vers les résultats","geometry":"rect","lineWidth":0,"style":{"fontSize":36,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/sz6t07ad","slideIndex":1,"position":{"left":88,"top":205,"width":500,"height":66},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/ryxcr2ts","slideIndex":1,"position":{"left":108,"top":221,"width":45,"height":30},"name":"text","text":"01","geometry":"rect","lineWidth":0,"style":{"fontSize":25.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/qxobyxs7","slideIndex":1,"position":{"left":170,"top":223,"width":385,"height":26},"name":"text","text":"Problème et objectifs","geometry":"rect","lineWidth":0,"style":{"fontSize":21.33,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/t4vah8be","slideIndex":1,"position":{"left":648,"top":205,"width":500,"height":66},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/832to3ut","slideIndex":1,"position":{"left":668,"top":221,"width":45,"height":30},"name":"text","text":"02","geometry":"rect","lineWidth":0,"style":{"fontSize":25.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/y90ri9sr","slideIndex":1,"position":{"left":730,"top":223,"width":385,"height":26},"name":"text","text":"Article scientifique","geometry":"rect","lineWidth":0,"style":{"fontSize":21.33,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/za98re9c","slideIndex":1,"position":{"left":88,"top":297,"width":500,"height":66},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/kbi9kjax","slideIndex":1,"position":{"left":108,"top":313,"width":45,"height":30},"name":"text","text":"03","geometry":"rect","lineWidth":0,"style":{"fontSize":25.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/lcbqtori","slideIndex":1,"position":{"left":170,"top":315,"width":385,"height":26},"name":"text","text":"Environnement","geometry":"rect","lineWidth":0,"style":{"fontSize":21.33,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/mxkrmt8n","slideIndex":1,"position":{"left":648,"top":297,"width":500,"height":66},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/7yt8ve98","slideIndex":1,"position":{"left":668,"top":313,"width":45,"height":30},"name":"text","text":"04","geometry":"rect","lineWidth":0,"style":{"fontSize":25.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/8z29ojqt","slideIndex":1,"position":{"left":730,"top":315,"width":385,"height":26},"name":"text","text":"Méthodologie","geometry":"rect","lineWidth":0,"style":{"fontSize":21.33,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/90bqxore","slideIndex":1,"position":{"left":88,"top":389,"width":500,"height":66},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/21g7apsj","slideIndex":1,"position":{"left":108,"top":405,"width":45,"height":30},"name":"text","text":"05","geometry":"rect","lineWidth":0,"style":{"fontSize":25.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/n2p8ju94","slideIndex":1,"position":{"left":170,"top":407,"width":385,"height":26},"name":"text","text":"Implémentation","geometry":"rect","lineWidth":0,"style":{"fontSize":21.33,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/3mxw7mxw","slideIndex":1,"position":{"left":648,"top":389,"width":500,"height":66},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/ilofyhgb","slideIndex":1,"position":{"left":668,"top":405,"width":45,"height":30},"name":"text","text":"06","geometry":"rect","lineWidth":0,"style":{"fontSize":25.33,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/5ozy9wfm","slideIndex":1,"position":{"left":730,"top":407,"width":385,"height":26},"name":"text","text":"Expériences et résultats","geometry":"rect","lineWidth":0,"style":{"fontSize":21.33,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/4nqx0ry1","slideIndex":1,"position":{"left":88,"top":481,"width":500,"height":66},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/rqhgb6xs","slideIndex":1,"position":{"left":108,"top":497,"width":45,"height":30},"name":"text","text":"07","geometry":"rect","lineWidth":0,"style":{"fontSize":25.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/qp8f21g7","slideIndex":1,"position":{"left":170,"top":499,"width":385,"height":26},"name":"text","text":"Discussion et conclusion","geometry":"rect","lineWidth":0,"style":{"fontSize":21.33,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/dszyxwfy","slideIndex":1,"position":{"left":74,"top":681,"width":560,"height":20},"name":"text","text":"Soutenance · MountainCar-v0 · Q-Learning tabulaire","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/srqx4ryd","slideIndex":1,"position":{"left":1150,"top":681,"width":60,"height":20},"name":"text","text":"01 / 14","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"right"}}
+{"kind":"notes","id":"nt/xcmbpn","slideIndex":1,"text":""}
+{"kind":"slide","id":"sl/1bn20a","slideIndex":2,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"02 · PROBLÉMATIQUE ET OBJECTIFS","textShapes":9,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/il4bitkj","slideIndex":2,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/5ofato3u","slideIndex":2,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/knmtkj29","slideIndex":2,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/vydsnels","slideIndex":2,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ax4be9k7","slideIndex":2,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/xkvapo3y","slideIndex":2,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/wzmtgj2d","slideIndex":2,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/nutsjulw","slideIndex":2,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/mtkba94b","slideIndex":2,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ozul432t","slideIndex":2,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/903md8je","slideIndex":2,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/mds32tkn","slideIndex":2,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ny14by18","slideIndex":2,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/0bal032x","slideIndex":2,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/1cjm98j2","slideIndex":2,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/e9s3ytkr","slideIndex":2,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/za1k7y1c","slideIndex":2,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/k7elcni1","slideIndex":2,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/l8nmlsjm","slideIndex":2,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/tczu9o7e","slideIndex":2,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/8bqdgj6t","slideIndex":2,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/7ahc7yp8","slideIndex":2,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/698beton","slideIndex":2,"position":{"left":74,"top":36,"width":440,"height":22},"name":"text","text":"02 · PROBLÉMATIQUE ET OBJECTIFS","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/l8zu5o7i","slideIndex":2,"position":{"left":74,"top":70,"width":1130,"height":58},"name":"text","text":"La voiture doit apprendre à accumuler de l’élan","geometry":"rect","lineWidth":0,"style":{"fontSize":36,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/k76tcj6x","slideIndex":2,"position":{"left":74,"top":210,"width":540,"height":260},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/jmxc3epc","slideIndex":2,"position":{"left":96,"top":228,"width":496,"height":24},"name":"text","text":"Problème","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/yloba9or","slideIndex":2,"position":{"left":96,"top":262,"width":496,"height":194},"name":"text","text":"Le moteur seul ne suffit pas pour atteindre le sommet.\n\nLa voiture doit osciller entre les deux versants afin d’accumuler de l’énergie.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/xkfu1476","slideIndex":2,"position":{"left":650,"top":210,"width":540,"height":260},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/wj6t8z6l","slideIndex":2,"position":{"left":672,"top":228,"width":496,"height":24},"name":"text","text":"Objectifs","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/mp4ri54j","slideIndex":2,"position":{"left":672,"top":262,"width":496,"height":194},"name":"text","text":"Apprendre cette stratégie sans règle codée à la main.\n\nAtteindre le drapeau en limitant le nombre d’étapes et la pénalité cumulée.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/nqdsba54","slideIndex":2,"position":{"left":74,"top":520,"width":1116,"height":62},"geometry":"roundRect","fillColor":"#102441","lineWidth":0}
+{"kind":"textbox","id":"sh/orm9kfmp","slideIndex":2,"position":{"left":100,"top":538,"width":1050,"height":24},"name":"text","text":"Récompense : −1 par étape · limite : 200 étapes par épisode","geometry":"rect","lineWidth":0,"style":{"fontSize":21.33,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"center"}}
+{"kind":"textbox","id":"sh/9svadkna","slideIndex":2,"position":{"left":74,"top":681,"width":560,"height":20},"name":"text","text":"Soutenance · MountainCar-v0 · Q-Learning tabulaire","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/elkre54n","slideIndex":2,"position":{"left":1150,"top":681,"width":60,"height":20},"name":"text","text":"02 / 14","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"right"}}
+{"kind":"notes","id":"nt/1bn20a","slideIndex":2,"text":""}
+{"kind":"slide","id":"sl/p5v282","slideIndex":3,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"03 · ENVIRONNEMENT","textShapes":11,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/h8bmhsfu","slideIndex":3,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/u503mdgj","slideIndex":3,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/f694fixo","slideIndex":3,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/s3ilk3yd","slideIndex":3,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/t4rmd8fy","slideIndex":3,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/6h03idg7","slideIndex":3,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/7294byxs","slideIndex":3,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/cz2lw7yh","slideIndex":3,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/d0vmpcf2","slideIndex":3,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/1czatwbi","slideIndex":3,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/gbq9krax","slideIndex":3,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/fahsrmtc","slideIndex":3,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/e98ri1sr","slideIndex":3,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/t8zqpwb6","slideIndex":3,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/s7q9gral","slideIndex":3,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/r6h8nmt0","slideIndex":3,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/65orehsv","slideIndex":3,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/d4ja1gbq","slideIndex":3,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/c3a9sba5","slideIndex":3,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/w7itozi1","slideIndex":3,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/x8ruxkzm","slideIndex":3,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/al0bmp0b","slideIndex":3,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/b69cvuhg","slideIndex":3,"position":{"left":74,"top":36,"width":440,"height":22},"name":"text","text":"03 · ENVIRONNEMENT","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/ojitkfi5","slideIndex":3,"position":{"left":74,"top":70,"width":1130,"height":58},"name":"text","text":"Position et vitesse en entrée, trois actions en sortie","geometry":"rect","lineWidth":0,"style":{"fontSize":36,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/mhgbi50z","slideIndex":3,"position":{"left":630,"top":190,"width":560,"height":105},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/ni9crahk","slideIndex":3,"position":{"left":652,"top":208,"width":516,"height":24},"name":"text","text":"État observé","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/0fytgfit","slideIndex":3,"position":{"left":652,"top":242,"width":516,"height":39},"name":"text","text":"Position et vitesse continues : position ∈ [−1,2 ; 0,6], vitesse ∈ [−0,07 ; 0,07].","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/1g7ap0ze","slideIndex":3,"position":{"left":630,"top":315,"width":560,"height":95},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/3a5czqlg","slideIndex":3,"position":{"left":652,"top":333,"width":516,"height":24},"name":"text","text":"Actions","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/29wvq5kv","slideIndex":3,"position":{"left":652,"top":367,"width":516,"height":29},"name":"text","text":"0 : gauche    1 : ne rien faire    2 : droite","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/pc7u103m","slideIndex":3,"position":{"left":630,"top":430,"width":560,"height":95},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/4bydsv21","slideIndex":3,"position":{"left":652,"top":448,"width":516,"height":24},"name":"text","text":"Fin d’épisode","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#54D68A","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/repc3alc","slideIndex":3,"position":{"left":652,"top":482,"width":516,"height":29},"name":"text","text":"But atteint ou limite de 200 étapes. L’évaluation distingue terminal et truncated.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"textbox","id":"sh/qdgvu5kr","slideIndex":3,"position":{"left":74,"top":650,"width":1120,"height":16},"name":"text","text":"Source : sortie de get_env_metadata et capture réelle de MountainCar-v0","geometry":"rect","lineWidth":0,"style":{"fontSize":10.67,"typeface":"Arial","color":"#AAB8CD","italic":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/dg7u5k3i","slideIndex":3,"position":{"left":74,"top":681,"width":560,"height":20},"name":"text","text":"Soutenance · MountainCar-v0 · Q-Learning tabulaire","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/cfydwf2x","slideIndex":3,"position":{"left":1150,"top":681,"width":60,"height":20},"name":"text","text":"03 / 14","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"right"}}
+{"kind":"image","id":"im/alovqp0n","slideIndex":3,"position":{"left":74,"top":205,"width":500,"height":350},"fit":"contain","name":"","alt":"MountainCar-v0"}
+{"kind":"notes","id":"nt/p5v282","slideIndex":3,"text":""}
+{"kind":"slide","id":"sl/2zfm3y","slideIndex":4,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"04 · RÉFÉRENCE SCIENTIFIQUE","textShapes":10,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/twfqx0n2","slideIndex":4,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/6t4rml4b","slideIndex":4,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/rud8vq5w","slideIndex":4,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/gj69sfmt","slideIndex":4,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/1kfq10ny","slideIndex":4,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/exorq54n","slideIndex":4,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/fyx8za58","slideIndex":4,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/wn2pgbm9","slideIndex":4,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/hovqpgnu","slideIndex":4,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ls7id4vm","slideIndex":4,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/0ryh4je1","slideIndex":4,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/zqp0bedg","slideIndex":4,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ypwz29wb","slideIndex":4,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/9w7ihovy","slideIndex":4,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/8vy18jed","slideIndex":4,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/nup0feds","slideIndex":4,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/mtgz69w7","slideIndex":4,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/x0rilovu","slideIndex":4,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/wzi1c3u9","slideIndex":4,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/g3ql872l","slideIndex":4,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/h4z2hc36","slideIndex":4,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/u1o36xkf","slideIndex":4,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/v2hkf2l0","slideIndex":4,"position":{"left":74,"top":36,"width":440,"height":22},"name":"text","text":"04 · RÉFÉRENCE SCIENTIFIQUE","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/47qlc72h","slideIndex":4,"position":{"left":74,"top":70,"width":1130,"height":58},"name":"text","text":"L’article fournit le cadre, pas une reproduction exacte","geometry":"rect","lineWidth":0,"style":{"fontSize":36,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/5sz2lc32","slideIndex":4,"position":{"left":74,"top":210,"width":520,"height":260},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/i583ahkr","slideIndex":4,"position":{"left":96,"top":228,"width":476,"height":24},"name":"text","text":"Référence","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/36hkj2lw","slideIndex":4,"position":{"left":96,"top":262,"width":476,"height":194},"name":"text","text":"Chavali et al. (2022)\n\nModelling a Reinforcement Learning Agent for Mountain Car Problem Using Q-Learning With Tabular Discretization\n\nIEEE MysuruCon · DOI 10.1109/MysuruCon55714.2022.9972352","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/kb61gn2d","slideIndex":4,"position":{"left":650,"top":210,"width":540,"height":120},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/lwf29s3y","slideIndex":4,"position":{"left":672,"top":228,"width":496,"height":24},"name":"text","text":"Ce que nous reprenons","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#54D68A","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/nqlofq5g","slideIndex":4,"position":{"left":672,"top":262,"width":496,"height":54},"name":"text","text":"MountainCar-v0, Q-Learning tabulaire et discrétisation de l’espace d’états.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/mpcnml4v","slideIndex":4,"position":{"left":650,"top":360,"width":540,"height":120},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/9sn6h0nm","slideIndex":4,"position":{"left":672,"top":378,"width":496,"height":24},"name":"text","text":"Ce que nous ajoutons","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/oru5ovm1","slideIndex":4,"position":{"left":672,"top":412,"width":496,"height":54},"name":"text","text":"Évaluation séparée, plusieurs seeds et distinction entre terminaison et troncature.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"textbox","id":"sh/zml4b654","slideIndex":4,"position":{"left":74,"top":681,"width":560,"height":20},"name":"text","text":"Soutenance · MountainCar-v0 · Q-Learning tabulaire","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/e1cni14z","slideIndex":4,"position":{"left":1150,"top":681,"width":60,"height":20},"name":"text","text":"04 / 14","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"right"}}
+{"kind":"notes","id":"nt/2zfm3y","slideIndex":4,"text":""}
+{"kind":"slide","id":"sl/whmkba","slideIndex":5,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"05 · MÉTHODOLOGIE","textShapes":19,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/wzylcz6d","slideIndex":5,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/bepkju5s","slideIndex":5,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/adg3apon","slideIndex":5,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/9c72hkn2","slideIndex":5,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/obyl8f6h","slideIndex":5,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/napkfa5w","slideIndex":5,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/m9w365ob","slideIndex":5,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/18n2d0nq","slideIndex":5,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/07el4f65","slideIndex":5,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/654zepsn","slideIndex":5,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/r6dg7ut8","slideIndex":5,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/s7mhgzat","slideIndex":5,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/t8vy94be","slideIndex":5,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/i1kzapcr","slideIndex":5,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/j2dg3utc","slideIndex":5,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/43mhczuh","slideIndex":5,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/54vy5kb2","slideIndex":5,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/uxkz65cf","slideIndex":5,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/vytgzat0","slideIndex":5,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/z6p4rm5g","slideIndex":5,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/e5gnihov","slideIndex":5,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/1s7mtwnm","slideIndex":5,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/07y5kr61","slideIndex":5,"position":{"left":74,"top":36,"width":440,"height":22},"name":"text","text":"05 · MÉTHODOLOGIE","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/nupovm5s","slideIndex":5,"position":{"left":74,"top":70,"width":1130,"height":58},"name":"text","text":"Q-Learning : apprendre la valeur de chaque action","geometry":"rect","lineWidth":0,"style":{"fontSize":36,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/mtgnmh47","slideIndex":5,"position":{"left":74,"top":215,"width":240,"height":68},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/9w76xwny","slideIndex":5,"position":{"left":94,"top":227,"width":200,"height":20},"name":"text","text":"Observer","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"center"}}
+{"kind":"textbox","id":"sh/ovy5ormd","slideIndex":5,"position":{"left":94,"top":252,"width":200,"height":18},"name":"text","text":"état s","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#AAB8CD","alignment":"center"}}
+{"kind":"shape","id":"sh/3y54j258","slideIndex":5,"position":{"left":314,"top":249,"width":42,"height":0},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/2xcnaxo3","slideIndex":5,"position":{"left":366,"top":215,"width":240,"height":68},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/s3a1k3ml","slideIndex":5,"position":{"left":386,"top":227,"width":200,"height":20},"name":"text","text":"Choisir","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"center"}}
+{"kind":"textbox","id":"sh/t4j2t836","slideIndex":5,"position":{"left":386,"top":252,"width":200,"height":18},"name":"text","text":"action ε-greedy","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#AAB8CD","alignment":"center"}}
+{"kind":"shape","id":"sh/6hsjit4v","slideIndex":5,"position":{"left":606,"top":249,"width":42,"height":0},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/721kryl0","slideIndex":5,"position":{"left":658,"top":215,"width":240,"height":68},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/kfa1gjmp","slideIndex":5,"position":{"left":678,"top":227,"width":200,"height":20},"name":"text","text":"Recevoir","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"center"}}
+{"kind":"textbox","id":"sh/5gj2po3a","slideIndex":5,"position":{"left":678,"top":252,"width":200,"height":18},"name":"text","text":"récompense r et état s′","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#AAB8CD","alignment":"center"}}
+{"kind":"shape","id":"sh/id8je94j","slideIndex":5,"position":{"left":898,"top":249,"width":42,"height":0},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/jehknel4","slideIndex":5,"position":{"left":950,"top":215,"width":240,"height":68},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/4bulsn2t","slideIndex":5,"position":{"left":970,"top":227,"width":200,"height":20},"name":"text","text":"Mettre à jour","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"center"}}
+{"kind":"textbox","id":"sh/pc321s3e","slideIndex":5,"position":{"left":970,"top":252,"width":200,"height":18},"name":"text","text":"Q(s,a)","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#AAB8CD","alignment":"center"}}
+{"kind":"shape","id":"sh/lgfytkjq","slideIndex":5,"position":{"left":74,"top":335,"width":1116,"height":82},"geometry":"roundRect","fillColor":"#102441","lineWidth":0}
+{"kind":"textbox","id":"sh/0f6hkf25","slideIndex":5,"position":{"left":100,"top":360,"width":1060,"height":30},"name":"text","text":"Q(s,a) ← Q(s,a) + α [ r + γ maxₐ′ Q(s′,a′) − Q(s,a) ]","geometry":"rect","lineWidth":0,"style":{"fontSize":26.67,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/zedgra10","slideIndex":5,"position":{"left":74,"top":460,"width":340,"height":110},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/ed4zi5kf","slideIndex":5,"position":{"left":96,"top":478,"width":296,"height":24},"name":"text","text":"α · apprentissage","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/9kfixkj2","slideIndex":5,"position":{"left":96,"top":512,"width":296,"height":44},"name":"text","text":"Poids donné à la nouvelle information.\nValeurs : 0,1 et 0,2.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/8j6hof2h","slideIndex":5,"position":{"left":454,"top":460,"width":340,"height":110},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/nixgva1w","slideIndex":5,"position":{"left":476,"top":478,"width":296,"height":24},"name":"text","text":"γ · futur","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/mhozmpkb","slideIndex":5,"position":{"left":476,"top":512,"width":296,"height":44},"name":"text","text":"Importance des récompenses futures.\nValeurs : 0,90 à 0,995.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/x8zi14jy","slideIndex":5,"position":{"left":834,"top":460,"width":356,"height":110},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/wnqhsz2d","slideIndex":5,"position":{"left":856,"top":478,"width":312,"height":24},"name":"text","text":"ε · exploration","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#54D68A","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/ut0vm10v","slideIndex":5,"position":{"left":856,"top":512,"width":312,"height":44},"name":"text","text":"Action aléatoire, puis décroissance.\nValeurs : 0,990 à 0,999.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"textbox","id":"sh/fu9wfmhg","slideIndex":5,"position":{"left":74,"top":681,"width":560,"height":20},"name":"text","text":"Soutenance · MountainCar-v0 · Q-Learning tabulaire","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/gvidori1","slideIndex":5,"position":{"left":1150,"top":681,"width":60,"height":20},"name":"text","text":"05 / 14","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"right"}}
+{"kind":"notes","id":"nt/whmkba","slideIndex":5,"text":""}
+{"kind":"slide","id":"sl/u55tyo","slideIndex":6,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"06 · DISCRÉTISATION","textShapes":10,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/nulwjed4","slideIndex":6,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/8vuxcjep","slideIndex":6,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/9w3el4va","slideIndex":6,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/axcfe9wf","slideIndex":6,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/vy5wned0","slideIndex":6,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/wzexgjel","slideIndex":6,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/x0nepov6","slideIndex":6,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/i1wfitwr","slideIndex":6,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/jm5wrydc","slideIndex":6,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/bqlkjq5g","slideIndex":6,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/qpcjql4v","slideIndex":6,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ds32lgn6","slideIndex":6,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/cru1svml","slideIndex":6,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/3m1kf654","slideIndex":6,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/21sjm14j","slideIndex":6,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/po32hgna","slideIndex":6,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/onu1obmp","slideIndex":6,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ni5kral8","slideIndex":6,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/mxw3y543","slideIndex":6,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/idgnq9ob","slideIndex":6,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/je94ze5g","slideIndex":6,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/kfi5sj61","slideIndex":6,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/5grm14nm","slideIndex":6,"position":{"left":74,"top":36,"width":440,"height":22},"name":"text","text":"06 · DISCRÉTISATION","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/6h0nu9o7","slideIndex":6,"position":{"left":74,"top":70,"width":1130,"height":58},"name":"text","text":"400 états discrets donnent 1 200 valeurs Q","geometry":"rect","lineWidth":0,"style":{"fontSize":36,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/7i943e5s","slideIndex":6,"position":{"left":90,"top":205,"width":420,"height":320},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"shape","id":"sh/sji5wj6d","slideIndex":6,"position":{"left":120,"top":240,"width":0,"height":280},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/tkr65ony","slideIndex":6,"position":{"left":120,"top":240,"width":340,"height":0},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/mlwnipo3","slideIndex":6,"position":{"left":154,"top":240,"width":0,"height":280},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/nm54rupo","slideIndex":6,"position":{"left":120,"top":268,"width":340,"height":0},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/psfydcb2","slideIndex":6,"position":{"left":188,"top":240,"width":0,"height":280},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/or6hk7ux","slideIndex":6,"position":{"left":120,"top":296,"width":340,"height":0},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/nqdgbmtc","slideIndex":6,"position":{"left":222,"top":240,"width":0,"height":280},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/2p4zihcr","slideIndex":6,"position":{"left":120,"top":324,"width":340,"height":0},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/xgfyhwbe","slideIndex":6,"position":{"left":256,"top":240,"width":0,"height":280},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/cf6horut","slideIndex":6,"position":{"left":120,"top":352,"width":340,"height":0},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/bexgfmt8","slideIndex":6,"position":{"left":290,"top":240,"width":0,"height":280},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/adozmhcn","slideIndex":6,"position":{"left":120,"top":380,"width":340,"height":0},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/dkvy5sva","slideIndex":6,"position":{"left":324,"top":240,"width":0,"height":280},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/sjmxcnup","slideIndex":6,"position":{"left":120,"top":408,"width":340,"height":0},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/wfa1kvex","slideIndex":6,"position":{"left":358,"top":240,"width":0,"height":280},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/hgj2d0vi","slideIndex":6,"position":{"left":120,"top":436,"width":340,"height":0},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/udsji5w7","slideIndex":6,"position":{"left":392,"top":240,"width":0,"height":280},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/ve1kbads","slideIndex":6,"position":{"left":120,"top":464,"width":340,"height":0},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/8ba1gve1","slideIndex":6,"position":{"left":426,"top":240,"width":0,"height":280},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/9cj290vm","slideIndex":6,"position":{"left":120,"top":492,"width":340,"height":0},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/m98jelwv","slideIndex":6,"position":{"left":460,"top":240,"width":0,"height":280},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"shape","id":"sh/7a1k7qdg","slideIndex":6,"position":{"left":120,"top":520,"width":340,"height":0},"geometry":"line","lineColor":"#20D4EF","lineWidth":1}
+{"kind":"textbox","id":"sh/k7q1cbe5","slideIndex":6,"position":{"left":128,"top":215,"width":320,"height":22},"name":"text","text":"Vitesse : 20 intervalles","geometry":"rect","lineWidth":0,"style":{"fontSize":16,"typeface":"Arial","color":"#AAB8CD","bold":true,"alignment":"center"}}
+{"kind":"textbox","id":"sh/l8z25gfa","slideIndex":6,"position":{"left":128,"top":530,"width":320,"height":22},"name":"text","text":"Position : 20 intervalles","geometry":"rect","lineWidth":0,"style":{"fontSize":16,"typeface":"Arial","color":"#AAB8CD","bold":true,"alignment":"center"}}
+{"kind":"textbox","id":"sh/nixkf6hc","slideIndex":6,"position":{"left":620,"top":255,"width":450,"height":70},"name":"text","text":"20 × 20 × 3","geometry":"rect","lineWidth":0,"style":{"fontSize":56,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/2ho3m1gr","slideIndex":6,"position":{"left":624,"top":340,"width":430,"height":28},"name":"text","text":"400 états × 3 actions","geometry":"rect","lineWidth":0,"style":{"fontSize":22.67,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/pkz2hgzi","slideIndex":6,"position":{"left":620,"top":405,"width":300,"height":70},"name":"text","text":"1 200","geometry":"rect","lineWidth":0,"style":{"fontSize":56,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/ojqlobyx","slideIndex":6,"position":{"left":624,"top":486,"width":400,"height":28},"name":"text","text":"valeurs Q à estimer","geometry":"rect","lineWidth":0,"style":{"fontSize":22.67,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/b6hkjqh8","slideIndex":6,"position":{"left":74,"top":681,"width":560,"height":20},"name":"text","text":"Soutenance · MountainCar-v0 · Q-Learning tabulaire","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/a583qlgn","slideIndex":6,"position":{"left":1150,"top":681,"width":60,"height":20},"name":"text","text":"06 / 14","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"right"}}
+{"kind":"notes","id":"nt/u55tyo","slideIndex":6,"text":""}
+{"kind":"slide","id":"sl/s3epwy","slideIndex":7,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"07 · IMPLÉMENTATION","textShapes":19,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/z2hcrmlc","slideIndex":7,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/03qt0r2x","slideIndex":7,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/14zutw3i","slideIndex":7,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/m58b21k3","slideIndex":7,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/n6hcvmlo","slideIndex":7,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/o7at4r2t","slideIndex":7,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/98juxwje","slideIndex":7,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/a9sb61kz","slideIndex":7,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ba1cz61k","slideIndex":7,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/rqtojqtk","slideIndex":7,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/65knqlcz","slideIndex":7,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/tsb6l0ba","slideIndex":7,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/sr25svup","slideIndex":7,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/j2tofqt8","slideIndex":7,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/i1knmlcn","slideIndex":7,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/54b6hgbe","slideIndex":7,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/k325obut","slideIndex":7,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/3ydoratc","slideIndex":7,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/2x47y5c7","slideIndex":7,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/yt8rq9wf","slideIndex":7,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/zuh8jedk","slideIndex":7,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/0vq9sje5","slideIndex":7,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/lgzqlovq","slideIndex":7,"position":{"left":74,"top":36,"width":440,"height":22},"name":"text","text":"07 · IMPLÉMENTATION","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/mh8rutwb","slideIndex":7,"position":{"left":74,"top":70,"width":1130,"height":58},"name":"text","text":"Une architecture modulaire, vérifiable et reproductible","geometry":"rect","lineWidth":0,"style":{"fontSize":36,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/nihsnedw","slideIndex":7,"position":{"left":74,"top":200,"width":250,"height":86},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/8ja9wjuh","slideIndex":7,"position":{"left":96,"top":218,"width":206,"height":24},"name":"text","text":"environment.py","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/9kjapov2","slideIndex":7,"position":{"left":96,"top":252,"width":206,"height":20},"name":"text","text":"Gymnasium + baseline","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/2loripw7","slideIndex":7,"position":{"left":366,"top":200,"width":250,"height":86},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/3mx8buds","slideIndex":7,"position":{"left":388,"top":218,"width":206,"height":24},"name":"text","text":"discretization.py","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/5sn2dwj6","slideIndex":7,"position":{"left":388,"top":252,"width":206,"height":20},"name":"text","text":"Observation → indices","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/4rel4r21","slideIndex":7,"position":{"left":658,"top":200,"width":250,"height":86},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/jq5kbm1g","slideIndex":7,"position":{"left":680,"top":218,"width":206,"height":24},"name":"text","text":"q_learning.py","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/ipw32hkv","slideIndex":7,"position":{"left":680,"top":252,"width":206,"height":20},"name":"text","text":"Q-table + mise à jour","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/dw72hwji","slideIndex":7,"position":{"left":950,"top":200,"width":250,"height":86},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/svel8rix","slideIndex":7,"position":{"left":972,"top":218,"width":206,"height":24},"name":"text","text":"training.py","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/ru5kfm1c","slideIndex":7,"position":{"left":972,"top":252,"width":206,"height":20},"name":"text","text":"Boucle d’entraînement","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/6tw361kr","slideIndex":7,"position":{"left":74,"top":320,"width":250,"height":86},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/90325cje","slideIndex":7,"position":{"left":96,"top":338,"width":206,"height":24},"name":"text","text":"evaluation.py","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/8zulw72t","slideIndex":7,"position":{"left":96,"top":372,"width":206,"height":20},"name":"text","text":"ε = 0, table figée","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/cf25kf21","slideIndex":7,"position":{"left":366,"top":320,"width":250,"height":86},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/xgb6dk3m","slideIndex":7,"position":{"left":388,"top":338,"width":206,"height":24},"name":"text","text":"experiments.py","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/ad0ni54b","slideIndex":7,"position":{"left":388,"top":372,"width":206,"height":20},"name":"text","text":"Sweep + confirmation","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/be9obalw","slideIndex":7,"position":{"left":658,"top":320,"width":250,"height":86},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/obi5gvm5","slideIndex":7,"position":{"left":680,"top":338,"width":206,"height":24},"name":"text","text":"visualization.py","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/pcr6903q","slideIndex":7,"position":{"left":680,"top":372,"width":206,"height":20},"name":"text","text":"Figures et heatmaps","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/2p0nel4z","slideIndex":7,"position":{"left":74,"top":500,"width":1116,"height":70},"geometry":"roundRect","fillColor":"#102441","lineWidth":0}
+{"kind":"textbox","id":"sh/nq9o7qlk","slideIndex":7,"position":{"left":98,"top":521,"width":1070,"height":28},"name":"text","text":"Contrôle réel : imports fonctionnels · Q-table (20, 20, 3) · captures et CSV générés par les notebooks","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"center"}}
+{"kind":"textbox","id":"sh/0ny5cvm9","slideIndex":7,"position":{"left":74,"top":681,"width":560,"height":20},"name":"text","text":"Soutenance · MountainCar-v0 · Q-Learning tabulaire","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/1or6503e","slideIndex":7,"position":{"left":1150,"top":681,"width":60,"height":20},"name":"text","text":"07 / 14","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"right"}}
+{"kind":"notes","id":"nt/s3epwy","slideIndex":7,"text":""}
+{"kind":"slide","id":"sl/jh8typ","slideIndex":8,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"08 · PROTOCOLE EXPÉRIMENTAL","textShapes":12,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/b65wjmhw","slideIndex":8,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/c7edcryh","slideIndex":8,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/d8nelwzm","slideIndex":8,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/y9wve1g7","slideIndex":8,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/za5wn6hs","slideIndex":8,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/0bedgbyd","slideIndex":8,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/lcnepgzy","slideIndex":8,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/udsv2x03","slideIndex":8,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/fe1cb2ho","slideIndex":8,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/vi1gnm1w","slideIndex":8,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/uhszeh0b","slideIndex":8,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/h4jypwjm","slideIndex":8,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/g3ahgri1","slideIndex":8,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/7e1gj21k","slideIndex":8,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/6dsfah0z","slideIndex":8,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/tgjylcjq","slideIndex":8,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/8faxc7i5","slideIndex":8,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/jahgf21o","slideIndex":8,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/y98f6x03","slideIndex":8,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/25ozix4v","slideIndex":8,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/n6hgr2lg","slideIndex":8,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/o7qhk7m1","slideIndex":8,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/98zitc3m","slideIndex":8,"position":{"left":74,"top":36,"width":440,"height":22},"name":"text","text":"08 · PROTOCOLE EXPÉRIMENTAL","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/a98zmx4r","slideIndex":8,"position":{"left":74,"top":70,"width":1130,"height":58},"name":"text","text":"Baseline, sweep et confirmation utilisent une évaluation séparée","geometry":"rect","lineWidth":0,"style":{"fontSize":36,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/bah0v2lc","slideIndex":8,"position":{"left":74,"top":210,"width":340,"height":245},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/wbqho7mx","slideIndex":8,"position":{"left":96,"top":228,"width":296,"height":24},"name":"text","text":"Baseline aléatoire","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/xczixc3i","slideIndex":8,"position":{"left":96,"top":262,"width":296,"height":179},"name":"text","text":"50 épisodes\n−200 en moyenne\n0 % de succès\n\nPoint de départ.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/yd8zqh43","slideIndex":8,"position":{"left":470,"top":210,"width":340,"height":245},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/je10zmlo","slideIndex":8,"position":{"left":492,"top":228,"width":296,"height":24},"name":"text","text":"Sweep","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/tkna50r2","slideIndex":8,"position":{"left":492,"top":262,"width":296,"height":179},"name":"text","text":"13 configurations\n65 runs\n5 seeds\n5 000 épisodes par run","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/sjetcfah","slideIndex":8,"position":{"left":866,"top":210,"width":324,"height":245},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/7ils3a9w","slideIndex":8,"position":{"left":888,"top":228,"width":280,"height":24},"name":"text","text":"Confirmation","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#54D68A","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/6hcba5sb","slideIndex":8,"position":{"left":888,"top":262,"width":280,"height":179},"name":"text","text":"α = 0,1 vs 0,2\n10 000 épisodes\n5 seeds\n50 épisodes d’évaluation","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/h8nu9kry","slideIndex":8,"position":{"left":74,"top":510,"width":1116,"height":60},"geometry":"roundRect","fillColor":"#102441","lineWidth":0}
+{"kind":"textbox","id":"sh/g7etgfad","slideIndex":8,"position":{"left":98,"top":529,"width":1070,"height":22},"name":"text","text":"Évaluation : ε = 0 · Q-table figée · aucune mise à jour","geometry":"rect","lineWidth":0,"style":{"fontSize":21.33,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"center"}}
+{"kind":"textbox","id":"sh/f65c7a98","slideIndex":8,"position":{"left":74,"top":650,"width":1120,"height":16},"name":"text","text":"Source : CSV du projet, seeds 42, 101, 202, 303, 404","geometry":"rect","lineWidth":0,"style":{"fontSize":10.67,"typeface":"Arial","color":"#AAB8CD","italic":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/ulwbe5sn","slideIndex":8,"position":{"left":74,"top":681,"width":560,"height":20},"name":"text","text":"Soutenance · MountainCar-v0 · Q-Learning tabulaire","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/pc7udkra","slideIndex":8,"position":{"left":1150,"top":681,"width":60,"height":20},"name":"text","text":"08 / 14","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"right"}}
+{"kind":"notes","id":"nt/jh8typ","slideIndex":8,"text":""}
+{"kind":"slide","id":"sl/czlce1","slideIndex":9,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"09 · RÉSULTAT DE BASE","textShapes":9,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/w36x0jed","slideIndex":9,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/v2xwrexs","slideIndex":9,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/u1ofy9wn","slideIndex":9,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/58zyxofa","slideIndex":9,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/476x43ep","slideIndex":9,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/j6xgvyx4","slideIndex":9,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/i5of2twj","slideIndex":9,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/lcvel4fq","slideIndex":9,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/kbmxsze5","slideIndex":9,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/6d4zqt8z","slideIndex":9,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/7edgzypk","slideIndex":9,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/sfmhs3qp","slideIndex":9,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/tgfy187a","slideIndex":9,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/uhozud8v","slideIndex":9,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/fixg3ypg","slideIndex":9,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/gj6hw3q1","slideIndex":9,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/h4fy587m","slideIndex":9,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/25ozyd87","slideIndex":9,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/36xg7ipc","slideIndex":9,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/zahgvi5k","slideIndex":9,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/y98fmd4z","slideIndex":9,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/lczyxsnq","slideIndex":9,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/0bqxonm5","slideIndex":9,"position":{"left":74,"top":36,"width":440,"height":22},"name":"text","text":"09 · RÉSULTAT DE BASE","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/r6xgri5o","slideIndex":9,"position":{"left":74,"top":70,"width":1130,"height":58},"name":"text","text":"L’agent appris réduit la pénalité et atteint le but","geometry":"rect","lineWidth":0,"style":{"fontSize":36,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/qlofid43","slideIndex":9,"position":{"left":74,"top":195,"width":500,"height":150},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/d8zyt8ne","slideIndex":9,"position":{"left":100,"top":220,"width":170,"height":56},"name":"text","text":"−200","geometry":"rect","lineWidth":0,"style":{"fontSize":50.67,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/c7qxk3m9","slideIndex":9,"position":{"left":280,"top":225,"width":250,"height":52},"name":"text","text":"Politique aléatoire\n0 % de succès · 200 étapes","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/3ixwny5c","slideIndex":9,"position":{"left":74,"top":375,"width":500,"height":150},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/2hofetor","slideIndex":9,"position":{"left":100,"top":400,"width":190,"height":56},"name":"text","text":"−136,28","geometry":"rect","lineWidth":0,"style":{"fontSize":44,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/sn2doz2p","slideIndex":9,"position":{"left":310,"top":405,"width":235,"height":52},"name":"text","text":"Q-Learning · α = 0,1\n100 % de succès · 136,28 étapes","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"textbox","id":"sh/6lkvmp4j","slideIndex":9,"position":{"left":74,"top":650,"width":1120,"height":16},"name":"text","text":"Source : 50 épisodes d’évaluation, ε = 0","geometry":"rect","lineWidth":0,"style":{"fontSize":10.67,"typeface":"Arial","color":"#AAB8CD","italic":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/7mtcful4","slideIndex":9,"position":{"left":74,"top":681,"width":560,"height":20},"name":"text","text":"Soutenance · MountainCar-v0 · Q-Learning tabulaire","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/grmdsj21","slideIndex":9,"position":{"left":1150,"top":681,"width":60,"height":20},"name":"text","text":"09 / 14","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"right"}}
+{"kind":"image","id":"im/6hcv6dsz","slideIndex":9,"position":{"left":630,"top":195,"width":560,"height":330},"fit":"contain","name":"","alt":"Random versus Q-learning evaluation"}
+{"kind":"notes","id":"nt/czlce1","slideIndex":9,"text":""}
+{"kind":"slide","id":"sl/z5apgm","slideIndex":10,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"10 · COMPARAISON DES HYPERPARAMÈTRES","textShapes":13,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/a9kbyx0f","slideIndex":10,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/xcba9sz6","slideIndex":10,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/wb2t0nil","slideIndex":10,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/jedcb2hc","slideIndex":10,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ydkb2x0r","slideIndex":10,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/lgvudcz2","slideIndex":10,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/kfmt47ih","slideIndex":10,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/zi9szyhs","slideIndex":10,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/eh0bqd07","slideIndex":10,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/cvmdwn6x","slideIndex":10,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/xwve5sni","slideIndex":10,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/at4vador","slideIndex":10,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/budw3i5c","slideIndex":10,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/kz6d07mt","slideIndex":10,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/l0fe9cne","slideIndex":10,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/yxovyxo3","slideIndex":10,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/jyxw725o","slideIndex":10,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/032d436p","slideIndex":10,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/14bux8na","slideIndex":10,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/hk3a14fy","slideIndex":10,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/gjutszyd","slideIndex":10,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/fylszux8","slideIndex":10,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/uxcbqpgn","slideIndex":10,"position":{"left":74,"top":36,"width":440,"height":22},"name":"text","text":"10 · COMPARAISON DES HYPERPARAMÈTRES","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/ponu54fa","slideIndex":10,"position":{"left":74,"top":70,"width":1130,"height":58},"name":"text","text":"La grille 20 × 20 est le meilleur compromis du sweep","geometry":"rect","lineWidth":0,"style":{"fontSize":36,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/4netwzyp","slideIndex":10,"position":{"left":74,"top":190,"width":520,"height":160},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/3m5c3ex4","slideIndex":10,"position":{"left":96,"top":208,"width":476,"height":24},"name":"text","text":"Discrétisation","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/2lcbu9gj","slideIndex":10,"position":{"left":96,"top":242,"width":476,"height":94},"name":"text","text":"10×10 : 65,2 %\n20×20 : 95,2 %\n30×30 : 76,8 %\n40×40 : 23,6 %","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/dsnu9of6","slideIndex":10,"position":{"left":650,"top":190,"width":520,"height":160},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/cret0jyl","slideIndex":10,"position":{"left":672,"top":208,"width":476,"height":24},"name":"text","text":"Taux d’apprentissage α","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/alozehsr","slideIndex":10,"position":{"left":672,"top":242,"width":476,"height":94},"name":"text","text":"α = 0,1 : 95,2 %\nα = 0,2 : 56,4 %\n\nLe résultat dépend du budget et des seeds.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/bmxg7m9c","slideIndex":10,"position":{"left":74,"top":390,"width":520,"height":160},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/wn6hgrax","slideIndex":10,"position":{"left":96,"top":408,"width":476,"height":24},"name":"text","text":"Facteur d’actualisation γ","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#54D68A","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/xofi9wri","slideIndex":10,"position":{"left":96,"top":442,"width":476,"height":94},"name":"text","text":"0,90 : 83,2 %\n0,95 : 72,4 %\n0,99 : 95,2 %\n0,995 : 93,2 %","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/yp8zi1s3","slideIndex":10,"position":{"left":650,"top":390,"width":520,"height":160},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/jqh0b69o","slideIndex":10,"position":{"left":672,"top":408,"width":476,"height":24},"name":"text","text":"Décroissance de ε","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/krqhkba9","slideIndex":10,"position":{"left":672,"top":442,"width":476,"height":94},"name":"text","text":"0,990 : 91,2 %\n0,995 : 95,2 %\n0,999 : 99,6 %\n\nConfigurations testées seulement.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"textbox","id":"sh/lszidwre","slideIndex":10,"position":{"left":74,"top":650,"width":1120,"height":16},"name":"text","text":"Source : Moyennes d’évaluation sur 50 épisodes par run","geometry":"rect","lineWidth":0,"style":{"fontSize":10.67,"typeface":"Arial","color":"#AAB8CD","italic":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/6d8zm1sz","slideIndex":10,"position":{"left":74,"top":681,"width":560,"height":20},"name":"text","text":"Soutenance · MountainCar-v0 · Q-Learning tabulaire","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/7eh0f69k","slideIndex":10,"position":{"left":1150,"top":681,"width":60,"height":20},"name":"text","text":"10 / 14","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"right"}}
+{"kind":"notes","id":"nt/z5apgm","slideIndex":10,"text":""}
+{"kind":"slide","id":"sl/3vnnja","slideIndex":11,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"11 · CONFIRMATION CONTRÔLÉE","textShapes":21,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/mx4jmp4z","slideIndex":11,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/90vih43q","slideIndex":11,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/8zm1ozm5","slideIndex":11,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/zad0bul8","slideIndex":11,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/y9kjip43","slideIndex":11,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/lwvidk3e","slideIndex":11,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/kbm1kfmt","slideIndex":11,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/b6t07alc","slideIndex":11,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/a5kje54r","slideIndex":11,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/g7ylg3y1","slideIndex":11,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/h87298zm","slideIndex":11,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/u5g3etgv","slideIndex":11,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/v6pk7yhg","slideIndex":11,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/83y1c3yp","slideIndex":11,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/t47258za","slideIndex":11,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/mhwjatgz","slideIndex":11,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/7ipk3yh4","slideIndex":11,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/szilony9","slideIndex":11,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/d0r2hszu","slideIndex":11,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/1w721s7y","slideIndex":11,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/0velsnqd","slideIndex":11,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/zu5kzi9s","slideIndex":11,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/etwj6d87","slideIndex":11,"position":{"left":74,"top":36,"width":440,"height":22},"name":"text","text":"11 · CONFIRMATION CONTRÔLÉE","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/dsn2x8rm","slideIndex":11,"position":{"left":74,"top":70,"width":1130,"height":58},"name":"text","text":"À 10 000 épisodes, α = 0,1 garde un léger avantage de récompense","geometry":"rect","lineWidth":0,"style":{"fontSize":36,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/rq5kvi9g","slideIndex":11,"position":{"left":650,"top":205,"width":540,"height":300},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/qpwj2d8b","slideIndex":11,"position":{"left":678,"top":230,"width":180,"height":22},"name":"text","text":"Indicateur","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/pon2t8rq","slideIndex":11,"position":{"left":910,"top":230,"width":110,"height":22},"name":"text","text":"α = 0,1","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"right"}}
+{"kind":"textbox","id":"sh/4nu103q5","slideIndex":11,"position":{"left":1060,"top":230,"width":110,"height":22},"name":"text","text":"α = 0,2","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"right"}}
+{"kind":"shape","id":"sh/ux8re5kr","slideIndex":11,"position":{"left":675,"top":260,"width":485,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/vih8nalc","slideIndex":11,"position":{"left":678,"top":280,"width":210,"height":22},"name":"text","text":"Récompense moyenne","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"textbox","id":"sh/wja9gf2x","slideIndex":11,"position":{"left":900,"top":280,"width":120,"height":22},"name":"text","text":"−146,332","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#F5F7FB","alignment":"right"}}
+{"kind":"textbox","id":"sh/hkjqpkj2","slideIndex":11,"position":{"left":1050,"top":280,"width":120,"height":22},"name":"text","text":"−149,412","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#F5F7FB","alignment":"right"}}
+{"kind":"textbox","id":"sh/mt87a5kf","slideIndex":11,"position":{"left":678,"top":328,"width":210,"height":22},"name":"text","text":"Succès moyen","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"textbox","id":"sh/7uh8jal0","slideIndex":11,"position":{"left":900,"top":328,"width":120,"height":22},"name":"text","text":"100 %","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#F5F7FB","alignment":"right"}}
+{"kind":"textbox","id":"sh/8vq9cf2l","slideIndex":11,"position":{"left":1050,"top":328,"width":120,"height":22},"name":"text","text":"100 %","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#F5F7FB","alignment":"right"}}
+{"kind":"textbox","id":"sh/9wzql036","slideIndex":11,"position":{"left":678,"top":376,"width":210,"height":22},"name":"text","text":"Épisodes entraînement","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"textbox","id":"sh/ypo76lkj","slideIndex":11,"position":{"left":900,"top":376,"width":120,"height":22},"name":"text","text":"10 000","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#F5F7FB","alignment":"right"}}
+{"kind":"textbox","id":"sh/zqx8fql4","slideIndex":11,"position":{"left":1050,"top":376,"width":120,"height":22},"name":"text","text":"10 000","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#F5F7FB","alignment":"right"}}
+{"kind":"textbox","id":"sh/bih4b65k","slideIndex":11,"position":{"left":678,"top":424,"width":210,"height":22},"name":"text","text":"Seeds","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"textbox","id":"sh/qh8ni1of","slideIndex":11,"position":{"left":900,"top":424,"width":120,"height":22},"name":"text","text":"5","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#F5F7FB","alignment":"right"}}
+{"kind":"textbox","id":"sh/dkzmdwnq","slideIndex":11,"position":{"left":1050,"top":424,"width":120,"height":22},"name":"text","text":"5","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#F5F7FB","alignment":"right"}}
+{"kind":"shape","id":"sh/cjq5kr65","slideIndex":11,"position":{"left":74,"top":550,"width":1116,"height":52},"geometry":"roundRect","fillColor":"#102441","lineWidth":0}
+{"kind":"textbox","id":"sh/3eh47m5o","slideIndex":11,"position":{"left":96,"top":565,"width":1070,"height":22},"name":"text","text":"Conclusion : les deux configurations réussissent, mais α = 0,1 utilise moins d’étapes en moyenne.","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"center"}}
+{"kind":"textbox","id":"sh/2d8neho3","slideIndex":11,"position":{"left":74,"top":650,"width":1120,"height":16},"name":"text","text":"Source : Confirmation contrôlée : 5 seeds × 50 épisodes d’évaluation","geometry":"rect","lineWidth":0,"style":{"fontSize":10.67,"typeface":"Arial","color":"#AAB8CD","italic":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/pgzm9wnu","slideIndex":11,"position":{"left":74,"top":681,"width":560,"height":20},"name":"text","text":"Soutenance · MountainCar-v0 · Q-Learning tabulaire","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/ofq5gr69","slideIndex":11,"position":{"left":1150,"top":681,"width":60,"height":20},"name":"text","text":"11 / 14","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"right"}}
+{"kind":"image","id":"im/faxsfe50","slideIndex":11,"position":{"left":74,"top":205,"width":520,"height":300},"fit":"contain","name":"","alt":"Alpha confirmation chart"}
+{"kind":"notes","id":"nt/3vnnja","slideIndex":11,"text":""}
+{"kind":"slide","id":"sl/hysqiw","slideIndex":12,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"12 · DISCUSSION","textShapes":9,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/nex4zytk","slideIndex":12,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/of6l83u5","slideIndex":12,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/p0fm18bq","slideIndex":12,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/e9432tc3","slideIndex":12,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/fadkveto","slideIndex":12,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/0b6l4ju9","slideIndex":12,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/1cf2xobu","slideIndex":12,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/q543y9c7","slideIndex":12,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/r6dkretc","slideIndex":12,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/7i5g3atw","slideIndex":12,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/6xwfu5cb","slideIndex":12,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/tkny50b2","slideIndex":12,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/8jexwfah","slideIndex":12,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/vmpg7at8","slideIndex":12,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ulwfy5sn","slideIndex":12,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ho7y9kby","slideIndex":12,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/gnyx0fad","slideIndex":12,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/bqlwvqto","slideIndex":12,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/apcfmlc3","slideIndex":12,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/elkjatcr","slideIndex":12,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/zmt03ydc","slideIndex":12,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/0721cjux","slideIndex":12,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/18bi5ovi","slideIndex":12,"position":{"left":74,"top":36,"width":440,"height":22},"name":"text","text":"12 · DISCUSSION","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/qh0j69cv","slideIndex":12,"position":{"left":74,"top":70,"width":1130,"height":58},"name":"text","text":"Les conclusions dépendent du budget d’entraînement","geometry":"rect","lineWidth":0,"style":{"fontSize":36,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/ri90zedg","slideIndex":12,"position":{"left":74,"top":205,"width":520,"height":300},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/cji18jul","slideIndex":12,"position":{"left":96,"top":223,"width":476,"height":24},"name":"text","text":"Faits observés","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/dkri1ov6","slideIndex":12,"position":{"left":96,"top":257,"width":476,"height":234},"name":"text","text":"La grille 20 × 20 domine dans le sweep présent.\n\nε_decay = 0,999 atteint 99,6 % de succès moyen.\n\nÀ 10 000 épisodes, α = 0,1 et α = 0,2 réussissent tous les épisodes évalués.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/idgz29wj","slideIndex":12,"position":{"left":650,"top":205,"width":540,"height":300},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/3e90ved4","slideIndex":12,"position":{"left":672,"top":223,"width":496,"height":24},"name":"text","text":"Interprétation prudente","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/l8fm1cfm","slideIndex":12,"position":{"left":672,"top":257,"width":496,"height":234},"name":"text","text":"Un budget plus long peut modifier le classement des hyperparamètres.\n\nLes résultats ne prouvent pas une optimalité universelle.\n\nDavantage de seeds et des intervalles de confiance renforceraient la conclusion.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/k76l87e1","slideIndex":12,"position":{"left":74,"top":550,"width":1116,"height":52},"geometry":"roundRect","fillColor":"#102441","lineWidth":0}
+{"kind":"textbox","id":"sh/j6x4z2xw","slideIndex":12,"position":{"left":96,"top":565,"width":1070,"height":22},"name":"text","text":"Une seule variable varie à la fois : les interactions entre paramètres restent non mesurées.","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"center"}}
+{"kind":"textbox","id":"sh/y5o36xwb","slideIndex":12,"position":{"left":74,"top":681,"width":560,"height":20},"name":"text","text":"Soutenance · MountainCar-v0 · Q-Learning tabulaire","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/x4vmxsfq","slideIndex":12,"position":{"left":1150,"top":681,"width":60,"height":20},"name":"text","text":"12 / 14","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"right"}}
+{"kind":"notes","id":"nt/hysqiw","slideIndex":12,"text":""}
+{"kind":"slide","id":"sl/uaetn5","slideIndex":13,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"13 · LIMITES ET PERSPECTIVES","textShapes":11,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/wvqtcnet","slideIndex":13,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/buhcj2x8","slideIndex":13,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/at8baxwn","slideIndex":13,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/5kjupcfa","slideIndex":13,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/kjatg7e5","slideIndex":13,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ji1cn2xk","slideIndex":13,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/ih8bexwz","slideIndex":13,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/1ofud8f6","slideIndex":13,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/0n6t43yl","slideIndex":13,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/y5sbaxgj","slideIndex":13,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/z61c32x4","slideIndex":13,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/07adc7yp","slideIndex":13,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/l8ju5cfu","slideIndex":13,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/mtcvehgf","slideIndex":13,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/7ulc7mx0","slideIndex":13,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/8vudgryl","slideIndex":13,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/9w3u9cf6","slideIndex":13,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/uxcvihgr","slideIndex":13,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/vylcbmxc","slideIndex":13,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/r25czmd4","slideIndex":13,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/61wbqhcz","slideIndex":13,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/t4nu1wva","slideIndex":13,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/s3etsrup","slideIndex":13,"position":{"left":74,"top":36,"width":440,"height":22},"name":"text","text":"13 · LIMITES ET PERSPECTIVES","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/jylsvmd8","slideIndex":13,"position":{"left":74,"top":70,"width":1130,"height":58},"name":"text","text":"La table tabulaire atteint ses limites quand l’état grandit","geometry":"rect","lineWidth":0,"style":{"fontSize":36,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/50nuxwve","slideIndex":13,"position":{"left":650,"top":190,"width":540,"height":100},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/4zutoret","slideIndex":13,"position":{"left":672,"top":208,"width":496,"height":24},"name":"text","text":"Discrétisation uniforme","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/valsr2dc","slideIndex":13,"position":{"left":672,"top":242,"width":496,"height":34},"name":"text","text":"Précision limitée lorsque la fonction de valeur varie vite.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/u9cbixwr","slideIndex":13,"position":{"left":650,"top":315,"width":540,"height":100},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/03qhcj6d","slideIndex":13,"position":{"left":672,"top":333,"width":496,"height":24},"name":"text","text":"Malédiction de la dimension","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/14zi5o7i","slideIndex":13,"position":{"left":672,"top":367,"width":496,"height":34},"name":"text","text":"Le nombre de cellules augmente rapidement avec chaque dimension.","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/e1oza987","slideIndex":13,"position":{"left":650,"top":440,"width":540,"height":100},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/z2x03eps","slideIndex":13,"position":{"left":672,"top":458,"width":496,"height":24},"name":"text","text":"Pistes","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#54D68A","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/orqhgj69","slideIndex":13,"position":{"left":672,"top":492,"width":496,"height":34},"name":"text","text":"Tile Coding · approximation de fonction · DQN","geometry":"rect","lineWidth":0,"style":{"fontSize":18.67,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"textbox","id":"sh/9szi9o7u","slideIndex":13,"position":{"left":74,"top":650,"width":1120,"height":16},"name":"text","text":"Source : Heatmap de politique générée à partir de la Q-table apprise","geometry":"rect","lineWidth":0,"style":{"fontSize":10.67,"typeface":"Arial","color":"#AAB8CD","italic":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/mp8ze9o3","slideIndex":13,"position":{"left":74,"top":681,"width":560,"height":20},"name":"text","text":"Soutenance · MountainCar-v0 · Q-Learning tabulaire","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/nqh07epo","slideIndex":13,"position":{"left":1150,"top":681,"width":60,"height":20},"name":"text","text":"13 / 14","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"right"}}
+{"kind":"image","id":"im/hc7y5w3y","slideIndex":13,"position":{"left":74,"top":190,"width":520,"height":330},"fit":"contain","name":"","alt":"Learned policy heatmap"}
+{"kind":"notes","id":"nt/uaetn5","slideIndex":13,"text":""}
+{"kind":"slide","id":"sl/defma7","slideIndex":14,"layout":{"id":"ly/qpk3idc7","name":"Blank"},"title":"14 · CONCLUSION","textShapes":13,"backgroundColor":"rgba(7,22,43,1)"}
+{"kind":"shape","id":"sh/kj2dg3q5","slideIndex":14,"position":{"left":0,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/zitwny9k","slideIndex":14,"position":{"left":100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/yhkved8f","slideIndex":14,"position":{"left":200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/tovetsr2","slideIndex":14,"position":{"left":300,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/8n2xknqh","slideIndex":14,"position":{"left":400,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/7mtwri9w","slideIndex":14,"position":{"left":500,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/6lkfid8b","slideIndex":14,"position":{"left":600,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/psrehori","slideIndex":14,"position":{"left":700,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/orid8jax","slideIndex":14,"position":{"left":800,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/e5cjylcr","slideIndex":14,"position":{"left":900,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/f6lk7qtw","slideIndex":14,"position":{"left":1000,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/g7u10vuh","slideIndex":14,"position":{"left":1100,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/183290b2","slideIndex":14,"position":{"left":1200,"top":0,"width":0,"height":720},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/29wj25cn","slideIndex":14,"position":{"left":0,"top":0,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/3a5kbat8","slideIndex":14,"position":{"left":0,"top":90,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/obel4fut","slideIndex":14,"position":{"left":0,"top":180,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/pcn2dkbe","slideIndex":14,"position":{"left":0,"top":270,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/qdw365cj","slideIndex":14,"position":{"left":0,"top":360,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/be5kfat4","slideIndex":14,"position":{"left":0,"top":450,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/7ip03u9c","slideIndex":14,"position":{"left":0,"top":540,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/mhgjup8r","slideIndex":14,"position":{"left":0,"top":630,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"shape","id":"sh/94725kri","slideIndex":14,"position":{"left":0,"top":720,"width":1280,"height":0},"geometry":"line","lineColor":"#173253","lineWidth":1}
+{"kind":"textbox","id":"sh/83y1wfqx","slideIndex":14,"position":{"left":74,"top":36,"width":440,"height":22},"name":"text","text":"14 · CONCLUSION","geometry":"rect","lineWidth":0,"style":{"fontSize":14.67,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/ze50za9g","slideIndex":14,"position":{"left":74,"top":70,"width":1130,"height":58},"name":"text","text":"Un agent efficace dans les configurations testées","geometry":"rect","lineWidth":0,"style":{"fontSize":36,"typeface":"Arial","color":"#F5F7FB","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/ydwjq58v","slideIndex":14,"position":{"left":74,"top":190,"width":710,"height":330},"geometry":"roundRect","fillColor":"#122A50","lineWidth":0}
+{"kind":"textbox","id":"sh/lg7i1kr6","slideIndex":14,"position":{"left":100,"top":220,"width":40,"height":34},"name":"text","text":"1","geometry":"rect","lineWidth":0,"style":{"fontSize":32,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/kfe1sfql","slideIndex":14,"position":{"left":150,"top":225,"width":590,"height":28},"name":"text","text":"La discrétisation 20 × 20 offre un bon compromis.","geometry":"rect","lineWidth":0,"style":{"fontSize":21.33,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"textbox","id":"sh/ba50va94","slideIndex":14,"position":{"left":100,"top":300,"width":40,"height":34},"name":"text","text":"2","geometry":"rect","lineWidth":0,"style":{"fontSize":32,"typeface":"Arial","color":"#8B5CF6","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/q9wjm5sj","slideIndex":14,"position":{"left":150,"top":305,"width":590,"height":54},"name":"text","text":"L’évaluation séparée atteint 100 % de succès sur 50 épisodes pour la baseline actuelle.","geometry":"rect","lineWidth":0,"style":{"fontSize":21.33,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"textbox","id":"sh/g3qpg725","slideIndex":14,"position":{"left":100,"top":410,"width":40,"height":34},"name":"text","text":"3","geometry":"rect","lineWidth":0,"style":{"fontSize":32,"typeface":"Arial","color":"#54D68A","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/h4jq9c3q","slideIndex":14,"position":{"left":150,"top":415,"width":590,"height":54},"name":"text","text":"Les limites motivent Tile Coding, l’approximation de fonction et le DQN.","geometry":"rect","lineWidth":0,"style":{"fontSize":21.33,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"shape","id":"sh/uh87exkf","slideIndex":14,"position":{"left":830,"top":190,"width":360,"height":330},"geometry":"roundRect","fillColor":"#102441","lineWidth":0}
+{"kind":"textbox","id":"sh/f2ho72lk","slideIndex":14,"position":{"left":860,"top":225,"width":280,"height":28},"name":"text","text":"Références","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Arial","color":"#20D4EF","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/47apk72h","slideIndex":14,"position":{"left":860,"top":275,"width":290,"height":190},"name":"text","text":"Chavali et al. (2022)\nIEEE MysuruCon\nDOI 10.1109/MysuruCon55714.2022.9972352\n\nGymnasium\nMountainCar-v0\n\ngymnasium.farama.org","geometry":"rect","lineWidth":0,"style":{"fontSize":17.33,"typeface":"Arial","color":"#F5F7FB","alignment":"left"}}
+{"kind":"textbox","id":"sh/p8jqdc32","slideIndex":14,"position":{"left":74,"top":650,"width":1120,"height":16},"name":"text","text":"Source : Résultats et figures du projet, version actuelle des CSV","geometry":"rect","lineWidth":0,"style":{"fontSize":10.67,"typeface":"Arial","color":"#AAB8CD","italic":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/25s7ihkb","slideIndex":14,"position":{"left":74,"top":681,"width":560,"height":20},"name":"text","text":"Soutenance · MountainCar-v0 · Q-Learning tabulaire","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"left"}}
+{"kind":"textbox","id":"sh/3618bmlw","slideIndex":14,"position":{"left":1150,"top":681,"width":60,"height":20},"name":"text","text":"14 / 14","geometry":"rect","lineWidth":0,"style":{"fontSize":12,"typeface":"Arial","color":"#AAB8CD","alignment":"right"}}
+{"kind":"notes","id":"nt/defma7","slideIndex":14,"text":""}

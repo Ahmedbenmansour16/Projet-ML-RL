@@ -1,0 +1,7 @@
+{
+  "total_duration_sec": 44.32942725002067,
+  "overall_success_rate_pct": 76.92999999999999,
+  "last_100_mean_reward": -135.71,
+  "last_100_mean_steps": 135.71,
+  "final_epsilon": 0.01
+}
